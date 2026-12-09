@@ -4,7 +4,7 @@
 # page with the images) in its Apps screen, as on apps.odoo.com.
 {
     "name": "TalkChief Phone",
-    "version": "18.0.1.1.6",
+    "version": "18.0.1.1.7",
     "category": "Productivity",
     "summary": "Call and answer with TalkChief from Odoo's top bar",
     "author": "TalkChief",

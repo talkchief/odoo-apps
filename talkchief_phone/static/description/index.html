@@ -33,13 +33,24 @@
         <ul>
             <li>A TalkChief account, with a phone line for each agent.</li>
             <li>Your Odoo database connected in the TalkChief web app (Integrations, CRM, Odoo) with an Odoo API key. Call logging uses Odoo's external API.</li>
-            <li>Odoo 18, 19 or 20, with the CRM app.</li>
+            <li>An <b>Odoo Online</b> database (yourcompany.odoo.com) on Odoo 18, 19 or 20, with the CRM app. Odoo.sh and on-premise databases are not supported yet.</li>
         </ul>
         <p>Search for "Odoo" in TalkChief's help center for the step-by-step setup guide.</p>
     </div>
 </section>
 
 <section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">FAQ</h3>
+        <p><b>Does it work on Odoo Online?</b><br/>Yes. It is a data module with no Python code: download it for your Odoo version, turn on developer mode, then open Apps and select Import Module.</p>
+        <p><b>Does it work on Odoo.sh or on-premise?</b><br/>Not yet. The TalkChief panel works only in Odoo Online databases (yourcompany.odoo.com).</p>
+        <p><b>Do I need a TalkChief account?</b><br/>Yes. The module shows TalkChief's calling panel; each agent signs in with their TalkChief account and needs a TalkChief phone line.</p>
+        <p><b>Are calls logged without the module?</b><br/>Call logging runs on TalkChief's servers through Odoo's external API, once your database is connected in the TalkChief web app. The module adds calling from Odoo's top bar.</p>
+        <p><b>Does Odoo place calls by itself?</b><br/>No. A clicked number only goes into the TalkChief dial pad; the agent checks it and clicks Call.</p>
+    </div>
+</section>
+
+<section class="oe_container">
     <div class="oe_row oe_spaced">
         <h3 class="oe_slogan">External service and your data</h3>
         <p>This module needs the TalkChief service, which runs outside Odoo. It shows TalkChief's calling panel (app.talkchief.io) inside Odoo.</p>
